@@ -17,7 +17,7 @@
   <br/>
 
   <!-- 2. 교육 과정 정보 -->
-  <h2>🎓 Current Education & Training</h2>
+  <h2>🎓 Education & Training</h2>
   
   <table align="center">
     <tr>
@@ -27,6 +27,10 @@
     <tr>
       <td align="center"><b>과정명</b></td>
       <td><b>[인텔] AI 융합 DX 마스터클래스</b><br/><sub>스마트팩토리 설계(70%) + 인공지능(30%)</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><b>기간</b></td>
+      <td><b>2026.06 ~ 2026.12</b> · 900시간 <b>수료</b></td>
     </tr>
     <tr>
       <td align="center"><b>주요 내용</b></td>
